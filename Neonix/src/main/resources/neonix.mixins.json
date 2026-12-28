@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.neonix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "OptionInstanceAccessor",
+    "SkyRendererMixin",
+    "FogRendererMixin",
+    "ItemInHandRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
